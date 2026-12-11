@@ -52,13 +52,18 @@
 - **Bằng chứng đóng góp:**
   - Commit [0671330](https://github.com/hhuydaugg/K5-L3-Track1-DAY25-NhomChuaCoTen-Team-Stakeholder-Management/commit/0671330) trong repo nhóm: Bài 2.
   - [Repo cá nhân của Linh](https://github.com/vugialinh905-wq/K5-L3-Track1-DAY25-2A202603677-VuGiaLinh-Team-Stakeholder-Management).
-  - Commit [6d76dce](https://github.com/vugialinh905-wq/K5-L3-Track1-DAY25-2A202603677-VuGiaLinh-Team-Stakeholder-Management/commit/6d76dce) và [a239cce](https://github.com/vugialinh905-wq/K5-L3-Track1-DAY25-2A202603677-VuGiaLinh-Team-Stakeholder-Management/commit/a239cce): 4 bài và pitch cá nhân.
-  - Commit [f71ce51](https://github.com/vugialinh905-wq/K5-L3-Track1-DAY25-2A202603677-VuGiaLinh-Team-Stakeholder-Management/commit/f71ce51): TEAM.md.
+  - Commit [30225b5](https://github.com/vugialinh905-wq/K5-L3-Track1-DAY25-2A202603677-VuGiaLinh-Team-Stakeholder-Management/commit/30225b5) và [a495dcc](https://github.com/vugialinh905-wq/K5-L3-Track1-DAY25-2A202603677-VuGiaLinh-Team-Stakeholder-Management/commit/a495dcc): 4 bài và pitch cá nhân.
+  - Commit [6c656e5](https://github.com/vugialinh905-wq/K5-L3-Track1-DAY25-2A202603677-VuGiaLinh-Team-Stakeholder-Management/commit/6c656e5): TEAM.md.
   - Pitch 3 câu chép vào [phiếu nháp của nhóm](report/working/02-pitch-ca-nhan.md).
 - **Điều đã học hoặc cách áp dụng vào dự án:** [Linh tự viết]
 
 ### NguyenHuyTan-2A202603925
 
-- **Công việc đã làm và phần bài phụ trách:** phụ trách Bài 3 · Thiết kế AI team và Bài 4 · Team Health & Growth Plan. [Tấn điền việc đã làm]
-- **Bằng chứng đóng góp:** [Tấn điền tên file hoặc link commit]
-- **Điều đã học hoặc cách áp dụng vào dự án:** [Tấn điền]
+- **Công việc đã làm và phần bài phụ trách:** phụ trách Bài 3 · Thiết kế AI team và Bài 4 · Team Health & Growth Plan.
+  - Bài 3: sửa cho khớp RACI ở Bài 2 (Huy tạm giữ vai AI Engineer, là R và A ở dòng tạm dừng). Vẽ lại sơ đồ để thấy luồng việc giữa các vai. Đổi vị trí thứ 3 từ UX sang phụ trách dữ liệu, bảo mật, vì Bài 1 xếp IT là người có thể chặn lớp thử.
+  - Bài 4: gom điểm của 3 người, tính trung bình và thấp–cao, ghi chỗ lệch nhiều nhất (chất lượng AI). Chốt kế hoạch 30 ngày. Sửa số liệu "1 trên 3" thành "lọt ở P01 và P03" cho đúng bảng tổng hợp ngày 19.
+  - Pitch 3 câu cho học viên lớp thử; điểm Team Health cá nhân.
+- **Bằng chứng đóng góp:** [Bài 3](report/team/03-ai-team.md) · [Bài 4](report/team/04-team-health-growth.md) · [Pitch cá nhân](report/working/02-pitch-ca-nhan.md) · [Điểm cá nhân](report/working/04-diem-ca-nhan.md) · commit của Besoi2004 trong repo nhóm.
+- **Điều đã học hoặc cách áp dụng vào dự án:**
+  - Champion chưa chắc dùng đúng: cả 3 tester ủng hộ AI nhưng vẫn tin kết luận sai. Vì vậy buổi đầu lớp thử phải cho học viên tự gặp một file sai tên.
+  - Điểm lệch nhiều nhất (chất lượng AI) là do nhóm chưa có thước đo chung, nên việc đầu tiên để nâng điểm này là bộ đề có đáp án, không phải sửa prompt.
