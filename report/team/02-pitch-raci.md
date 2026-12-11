@@ -2,30 +2,35 @@
 
 ## Stakeholder chính
 
-- Người / vai trò: **TA trưởng lớp thử**.
-- Mối lo chính: AI báo "Đạt" trong khi file sai tên, học viên mất điểm và TA là người phải giải quyết khiếu nại.
+- **Người / vai trò:** TA trưởng lớp thử.
+- **Mối lo chính:** AI báo "Đạt" sai, học viên nộp thiếu hoặc sai tên file, và TA phải nhận khiếu nại. Duyệt hết kết luận cũng làm TA thêm việc.
 
-## Pitch của nhóm
+## Pitch của nhóm · tối đa nửa trang
 
-- **Kết luận / đề xuất:** xin thử AI kiểm repo ở một lớp trong 2 lab; AI chỉ nêu file thiếu hoặc sai tên, TA xem trước khi kết quả đến học viên.
-- **Lý do:** sai tên hoặc thiếu file có thể làm bài không được chấm; học viên đang mất công tự dò; AI không sửa repo, không nộp link.
-- **Bằng chứng:** ngày 17, một học viên đặt sai tên repo và phải xin tạo lại; một học viên khác tốn khoảng 2 giờ kiểm một lab. Ngày 19, cả 3 người thử chọn phương án AI tự kiểm, nhưng file sai tên cài sẵn lọt ở 2/3 phiên. Mẫu chỉ 3 người, repo giả lập. Trong lớp thử sẽ đo số kết luận TA phải sửa và số bài phải nộp lại.
-- **Việc cần quyết định:** TA trưởng quyết trước **2026-12-18**: có nhận duyệt cho 2 lab không, và ai cùng chốt danh sách file đúng.
+- **Kết luận / đề xuất:** thử AI kiểm repo cho 2 lab đầu của một lớp, anh/chị duyệt mọi kết luận trước khi học viên thấy. AI không sửa repo, không nộp link.
+- **Lý do:** sai tên repo hoặc thiếu file có thể làm bài không được chấm và phải xin nộp lại. Mỗi kết luận đặt tên file yêu cầu cạnh tên file đang có để duyệt nhanh.
+- **Bằng chứng:** phỏng vấn ngày 17, một học viên đặt sai tên repo phải xin tạo lại; một học viên khác mất khoảng 2 tiếng tự kiểm một lab. Thử ngày 19, cả 3 người chọn phương án AI tự kiểm nhưng 2/3 để lọt file sai tên cài sẵn. Mẫu nhỏ, repo giả lập. Lớp thử sẽ đo số bài phải nộp lại và tỷ lệ kết luận TA phải sửa.
+- **Việc cần quyết định:** trước **18/12/2026**, TA trưởng quyết: (1) có nhận duyệt cho 2 lab không; (2) TA nào cùng ghi đáp án bộ đề; (3) danh sách file đúng của 2 lab.
 
-**Phản biện có khả năng gặp:** "Duyệt hết thì tôi thêm việc, có đáng không?"
+**Phản biện có khả năng gặp:** "Học viên nộp sai rồi bảo tại AI báo Đạt thì ai chịu?"
 
-**Câu trả lời:** mỗi kết luận hiện tên file yêu cầu cạnh tên file đang có để duyệt nhanh. Nhóm ghi thời gian duyệt ngay lab đầu; nếu tốn hơn thời gian xử lý bài nộp sai thì dừng thử.
+**Câu trả lời:** TA đặt tiêu chí và giữ quyền duyệt; kết quả ghi rõ "AI soạn, chỉ kiểm cấu trúc, không thay việc chấm". Chỉ bớt duyệt (Mức 1) khi không có lần báo Đạt sai nào trên ít nhất 300 repo, TA phải sửa dưới 10% và TA trưởng ký. Nếu một bài bị 0 điểm vì AI báo Đạt sai, nhóm tạm dừng ngay trong ngày.
 
-## RACI
+## RACI · 6 dòng
 
 R: thực hiện · A: chịu trách nhiệm cuối · C: hỏi trước · I: báo sau.
 
 | Công việc / quyết định | R | A | C | I |
 | --- | --- | --- | --- | --- |
-| Lập bộ repo mẫu và đáp án | Linh | Linh | TA trưởng | Huy, Tấn |
-| Xây bản AI kiểm và màn hình đối chiếu | Huy | Huy | Linh, Tấn | TA trưởng |
-| Test với học viên, đo số lỗi bị lọt | Tấn | Tấn | Linh | Huy, TA trưởng |
-| Tạm dừng hệ thống | Huy | Huy | TA trưởng | Linh, Tấn, Ban điều phối, học viên lớp thử |
-| Xin quyết định dùng chính thức | Huy | Ban điều phối | TA trưởng, Phụ trách dữ liệu / IT | Linh, Tấn |
+| Soạn file yêu cầu nộp bài cho từng lab | Linh | Huy | TA trưởng, Giảng viên ra đề | Ban điều phối |
+| Xây bộ đề repo có đáp án (mục tiêu 200 repo) | Linh, Tấn | Huy | TA trưởng | Ban điều phối |
+| Theo dõi tỷ lệ TA phải sửa, số lần báo Đạt sai; báo cáo sau mỗi lab | Tấn | Huy | TA trưởng | Ban điều phối |
+| Tạm dừng hệ thống khi phát hiện báo Đạt sai | Huy | Huy | Không (dừng trước, báo sau) | TA trưởng, Ban điều phối, học viên lớp thử |
+| Cho phép dịch vụ đọc repo, xử lý dữ liệu học viên * | Huy | IT và phụ trách dữ liệu | Ban điều phối | Linh, Tấn |
+| Xin quyết định dùng chính thức cho cả khóa (Mức 2) * | Huy | Ban điều phối | TA trưởng, IT và phụ trách dữ liệu | Linh, Tấn |
 
-Vai trong RACI là đề xuất, cần Huy và Tấn đồng ý. Ban điều phối cần xác nhận mình là A ở dòng cuối.
+- **Mức 0:** TA duyệt 100% kết luận. **Mức 1:** TA duyệt mục không chắc và lấy mẫu phần còn lại. **Mức 2:** AI trả kết quả ngay, TA xử lý ca được chuyển lên và kiểm ngẫu nhiên.
+- Vai AI Engineer còn thiếu ([Bài 3](03-ai-team.md)); Huy tạm giữ đến khi bổ sung được.
+- Dòng có dấu * thuộc thẩm quyền của chương trình: Huy chuẩn bị hồ sơ, stakeholder cần xác nhận mình là A.
+
+Pitch cá nhân 3 câu: [phiếu nháp](../working/02-pitch-ca-nhan.md).

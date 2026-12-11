@@ -4,4 +4,5 @@ Trong 5 phút, mỗi người chấm 1–5 cho cả bốn khía cạnh. Sau đó
 
 | Thành viên | Chất lượng AI | Tiến độ | Tinh thần team | Tốc độ ra sản phẩm | Ghi chú |
 | --- | --- | --- | --- | --- | --- |
-| [điền] | [1–5] | [1–5] | [1–5] | [1–5] | [điền] |
+| Nguyễn Hoàng Huy | 2 | 3 | 4 | 2 | Chấm theo dấu vết trong repo nhóm đến 11/12; căn cứ từng điểm ở bài 4 |
+| Vũ Gia Linh | 2 | 3 | 4 | 2 | Tự chấm |

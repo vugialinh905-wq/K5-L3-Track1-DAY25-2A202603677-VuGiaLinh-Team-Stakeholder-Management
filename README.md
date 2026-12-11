@@ -20,10 +20,10 @@
 | Thông tin | Nhóm điền |
 | --- | --- |
 | Tên nhóm | Nhóm Chưa Có Tên |
-| Dự án và việc AI hỗ trợ | AI kiểm repo bài lab: chỉ ra file thiếu hoặc sai tên trước khi nộp |
-| Người dùng trực tiếp và người có quyền quyết định | Học viên; TA trưởng và ban điều phối quyết định cho dùng |
-| Giai đoạn hiện tại | Prototype đã test, chưa có AI chạy thật |
-| Vấn đề cần xử lý tiếp | Định nghĩa "đúng format" và đo lỗi AI bỏ lọt |
+| Dự án và việc AI hỗ trợ | AI kiểm repo bài lab trước khi nộp: đối chiếu tên repo và các file với yêu cầu nộp bài, chỉ ra file thiếu hoặc sai tên, không sửa repo và không nộp thay |
+| Người dùng trực tiếp và người có quyền quyết định | Dùng: học viên nộp bài qua GitHub; TA trưởng duyệt kết luận ở Mức 0. Quyết định dùng chính thức: ban điều phối chương trình (giả định, chưa xác minh) |
+| Giai đoạn hiện tại | MVP: prototype đã thử với 3 học viên ([ngày 19](https://github.com/hhuydaugg/K5-Track1-Day19-NhomChuaCoTen)), có [lộ trình](https://github.com/hhuydaugg/K5-Track1-Day23-2A202603410-NguyenHoangHuy-AI-Product-Roadmap); chưa có AI chạy thật, chưa có bộ đề |
+| Vấn đề cần xử lý tiếp | Ở buổi thử ngày 19, 2 trên 3 tester để lọt file sai tên cài sẵn; cần TA định nghĩa "đúng format" và duyệt kết luận trước khi chạy lớp thử |
 | Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.
