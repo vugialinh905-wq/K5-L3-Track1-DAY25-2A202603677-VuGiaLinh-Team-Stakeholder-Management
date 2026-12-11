@@ -22,7 +22,7 @@
 | Công cụ | Dùng vào việc gì | Đã kiểm tra thế nào |
 | --- | --- | --- |
 | Claude (Claude Code) | Đọc slide Day 25 trên LMS và repo đề. Chép số liệu từ repo nhóm ngày 17, 19, 23. Soạn nháp 4 bài, pitch 3 câu và điểm Team Health kèm căn cứ | Mỗi con số được đối chiếu với file nguồn ở repo ngày 17, 19, 23; git log repo ngày 19 xác nhận commit cuối là 3/12. Thái độ của stakeholder chưa gặp đều ghi "dự đoán". RACI được soát bằng script: mỗi dòng đúng một A, có R. Huy đọc lại và sửa: [điền] |
-| Claude (Linh dùng) | Soạn nháp bản riêng 4 bài và pitch cá nhân trong repo cá nhân của Linh (theo TEAM.md trong repo đó) | [Linh ghi cách đã kiểm tra] |
+| Claude (Linh dùng) | Soạn nháp bản riêng 4 bài và pitch cá nhân trong repo cá nhân của Linh (theo TEAM.md trong repo đó) | Khi soạn, Claude đối chiếu các số phỏng vấn và test với repo Day 17, Day 19 |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
@@ -55,7 +55,7 @@
   - Commit [30225b5](https://github.com/vugialinh905-wq/K5-L3-Track1-DAY25-2A202603677-VuGiaLinh-Team-Stakeholder-Management/commit/30225b5) và [a495dcc](https://github.com/vugialinh905-wq/K5-L3-Track1-DAY25-2A202603677-VuGiaLinh-Team-Stakeholder-Management/commit/a495dcc): 4 bài và pitch cá nhân.
   - Commit [6c656e5](https://github.com/vugialinh905-wq/K5-L3-Track1-DAY25-2A202603677-VuGiaLinh-Team-Stakeholder-Management/commit/6c656e5): TEAM.md.
   - Pitch 3 câu chép vào [phiếu nháp của nhóm](report/working/02-pitch-ca-nhan.md).
-- **Điều đã học hoặc cách áp dụng vào dự án:** [Linh tự viết]
+- **Điều đã học hoặc cách áp dụng vào dự án:** Muốn TA đồng ý cho thử AI thì phải nói rõ họ tốn thêm việc gì và khi nào dừng thử, không chỉ nói lợi ích.
 
 ### NguyenHuyTan-2A202603925
 
