@@ -19,11 +19,11 @@
 
 | Thông tin | Nhóm điền |
 | --- | --- |
-| Tên nhóm | VuGiaLinh |
-| Dự án và việc AI hỗ trợ | Trợ lý hoàn phí LogiX-VN: AI soạn đề xuất hoàn phí để nhân viên CSKH xem lại |
-| Người dùng trực tiếp và người có quyền quyết định | Nhân viên CSKH; Giám đốc vận hành |
-| Giai đoạn hiện tại | Chuẩn bị pilot |
-| Vấn đề cần xử lý tiếp | Chặn hoàn trùng và chốt lại lịch pilot |
+| Tên nhóm | Nhóm Chưa Có Tên |
+| Dự án và việc AI hỗ trợ | AI kiểm repo bài lab: chỉ ra file thiếu hoặc sai tên trước khi nộp |
+| Người dùng trực tiếp và người có quyền quyết định | Học viên; TA trưởng và ban điều phối quyết định cho dùng |
+| Giai đoạn hiện tại | Prototype đã test, chưa có AI chạy thật |
+| Vấn đề cần xử lý tiếp | Định nghĩa "đúng format" và đo lỗi AI bỏ lọt |
 | Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.

@@ -2,22 +2,24 @@
 
 ## Hiện trạng
 
-| Khía cạnh | Điểm trung bình | Thấp – cao | Ghi chú / bằng chứng |
-| --- | --- | --- | --- |
-| Chất lượng AI | [chấm 1–5] | [chấm] | Dữ liệu chạy thử: `noi_dia` 95,0% thành công, `hang_nang` 74,1%, `quoc_te` 27,3% |
-| Tiến độ | [chấm 1–5] | [chấm] | Hạn 2026-12-01 của điều kiện 1–2 đã qua, chưa thấy bằng chứng hoàn thành |
-| Tinh thần team | [chấm 1–5] | [chấm] | [ghi điều quan sát được] |
-| Tốc độ ra sản phẩm | [chấm 1–5] | [chấm] | [ghi thời gian từ lúc sửa đến lúc người dùng dùng được] |
+| Khía cạnh | Huy | Linh | Tấn | Trung bình · thấp–cao | Ghi chú / bằng chứng |
+| --- | --- | --- | --- | --- | --- |
+| Chất lượng AI | 2 | [ ] | [ ] | [tính] | Chưa có AI thật, chưa có bộ đáp án |
+| Tiến độ | 3 | [ ] | [ ] | [tính] | Có prototype và 3 phiên test, chưa làm bản chạy thật |
+| Tinh thần team | 4 | [ ] | [ ] | [tính] | Ngày 3/12 cả ba commit phần của mình |
+| Tốc độ ra sản phẩm | 2 | [ ] | [ ] | [tính] | Cải tiến chốt 3/12 (đặt hai tên file cạnh nhau) chưa thấy trong repo |
 
-**Chỗ điểm lệch nhiều nhất và điều rút ra:** [điền sau khi chấm. Bài làm một người nên không có chênh lệch giữa các thành viên]
+Điểm của Huy lấy từ bản cá nhân của Huy.
+
+**Chỗ điểm lệch nhiều nhất và điều nhóm rút ra:** [điền sau khi Linh và Tấn chấm, bàn xong]
 
 ## Kế hoạch 30 ngày
 
 | Điều cần cải thiện | Việc trong 30 ngày | Người phụ trách | Dấu hiệu hoàn thành |
 | --- | --- | --- | --- |
-| An toàn tiền trước khi chạy | Làm khoá chống trùng và đối soát mỗi giờ, kiểm thử ca 7, 20 | Kỹ sư trưởng agent | Bộ test đạt, 0 ca hoàn trùng, Kế toán trưởng xác nhận |
-| Số liệu thật thay giả lập | Bật 10 event; đo phút xem lại, làm lại; tính lại chi phí | PM trợ lý hoàn phí | Có báo cáo chi phí từ số đo sau tuần pilot đầu |
-| Lịch pilot khớp thực tế | Rà điều kiện, đặt lại ngày bắt đầu và kiểm tra `decision_date` đủ mẫu | PM trợ lý hoàn phí | Lịch mới được Giám đốc vận hành xác nhận trước 2026-12-18 |
+| Chưa đo được AI | Lập 20 repo mẫu có cài lỗi, hai người ghi đáp án độc lập, nhờ TA xác nhận | Linh | 20 repo có đáp án, các chỗ lệch đã chốt |
+| Cải tiến chưa thành sản phẩm | Làm màn hình đặt tên file yêu cầu cạnh tên file đang có | Huy | Bản dùng được trên link prototype |
+| Chưa biết người dùng có bắt được lỗi | Test lại với file sai tên cài sẵn | Tấn | Có số người phát hiện được, so với ngày 19 |
 
-- **Năng lực cần nâng:** PM trợ lý hoàn phí, trục **Business**, từ L1 (giả định) lên L2: tự đo và giải thích chi phí mỗi việc thành công bằng số thật, qua việc làm báo cáo tuần.
-- **Vị trí cần hỗ trợ:** kỹ sư tích hợp sổ cái (mượn từ IT / kế toán), vì lỗi mất tiền đang chặn pilot.
+- **Năng lực cần nâng:** Linh, trục **Technical**, từ L1 lên L2 (tự đánh giá, cần xác nhận): viết bộ đáp án và script đo kết quả AI.
+- **Vị trí cần hỗ trợ:** một TA cố vấn, vì nhóm chưa tự quyết được thế nào là đúng format.

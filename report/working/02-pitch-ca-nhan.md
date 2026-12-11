@@ -2,4 +2,4 @@
 
 | Thành viên | Stakeholder khác | Pitch 3 câu |
 | --- | --- | --- |
-| Vũ Gia Linh | Kế toán trưởng | Đề nghị anh/chị duyệt quy tắc đối soát sổ cái và kiểm mẫu 100 đơn mỗi tuần trước khi pilot trợ lý hoàn phí chạy. Đối soát theo `trace_id` giúp phát hiện tin "đã hoàn" không có bút toán và đơn hoàn sai theo bảng giá cũ. Xin anh/chị cử một người cùng chốt quy tắc trước ngày 2026-12-18. |
+| Vũ Gia Linh | Phụ trách dữ liệu / IT | Nhóm xin anh/chị góp ý trước khi cho AI kiểm repo ở một lớp thử. Công cụ chỉ đọc tên repo và danh sách file, không sửa và không lưu nội dung file. Anh/chị xem giúp sơ đồ luồng dữ liệu và cho biết điều kiện nào phải đạt trước khi chạy. |

@@ -1,26 +1,26 @@
 # Bài 1 · Sơ đồ stakeholder và chiến lược
 
-**Dự án:** Trợ lý hoàn phí LogiX-VN (chuẩn bị pilot). Thái độ, được/mất bên dưới là **giả định**, xác minh bằng trao đổi trực tiếp trước khi pilot bắt đầu.
+**Dự án:** AI kiểm repo bài lab trước khi nộp (chỉ ra file thiếu hoặc sai tên; không sửa, không nộp thay). Thái độ ghi *(đã gặp)* lấy từ phỏng vấn và test ngày 17, 19; còn lại là *(dự đoán)*.
 
 ## Ma trận ảnh hưởng – quan tâm
 
-*Ảnh hưởng cao:* có quyền duyệt, dừng hoặc làm chậm pilot. *Quan tâm cao:* công việc, trách nhiệm hoặc tiền của họ bị tác động trực tiếp.
+*Ảnh hưởng:* quyền cho dùng, chặn, hoặc đặt ra yêu cầu nộp bài. *Quan tâm:* điểm số, trách nhiệm hay khối lượng việc bị đổi trực tiếp.
 
 | | Quan tâm thấp | Quan tâm cao |
 | --- | --- | --- |
-| **Ảnh hưởng cao** | Giữ hài lòng: Kế toán trưởng, Phụ trách bảo mật / IT | Quản lý chặt: Giám đốc vận hành, Trưởng nhóm CSKH |
-| **Ảnh hưởng thấp** | Theo dõi: Đối tác (`doi_tac`, ngoài phạm vi pilot) | Thông tin đầy đủ: Nhân viên CSKH, Khách xin hoàn phí |
+| **Ảnh hưởng cao** | Giữ hài lòng: Ban điều phối, Giảng viên ra đề, Phụ trách dữ liệu / IT | Quản lý chặt: TA trưởng, Học viên lớp thử |
+| **Ảnh hưởng thấp** | Theo dõi: Học viên track khác | Thông tin đầy đủ: Các TA khác |
 
 ## Đánh giá và chiến lược
 
 | Người / vai trò | Nhóm · thái độ | Được / mất | Mối lo | Hành động tiếp theo | Khi nào |
 | --- | --- | --- | --- | --- | --- |
-| Giám đốc vận hành (quyết định) | Quản lý chặt · ủng hộ, **Champion 1** | Giảm chi phí xử lý / chịu trách nhiệm nếu mất tiền | Hoàn trùng, báo "đã hoàn" sai | Trình phạm vi pilot, điều kiện dừng, xin chốt ngày bắt đầu | 2026-12-15 |
-| Trưởng nhóm CSKH (quản lý người dùng) | Quản lý chặt · ủng hộ, **Champion 2** | Đội bớt việc lặp / thêm việc xem lại | Xem lại 100% không giảm được việc | Cùng chốt cách đo phút xem lại, làm lại và ngưỡng giảm xem lại | 2026-12-16 |
-| Kế toán trưởng (nguồn bảng giá, sổ cái) | Giữ hài lòng · **thận trọng 1** | Có đối soát theo từng yêu cầu / thêm việc kiểm mẫu | Sai số tiền, bảng giá cũ trong bộ nhớ đệm | Duyệt quy tắc đối soát và kiểm mẫu 100 đơn/tuần | 2026-12-18 |
-| Phụ trách bảo mật / IT (giữ cửa kỹ thuật) | Giữ hài lòng · **thận trọng 2** | Quyền truy cập, log rõ hơn / thêm hệ thống phải trông | Lộ dữ liệu khách, quyền ghi sổ cái quá rộng | Gửi sơ đồ luồng dữ liệu và quyền, xin lịch thẩm định | 2026-12-18 |
-| Nhân viên CSKH (người dùng) | Thông tin đầy đủ · trung lập | Soạn nhanh hơn / lo bị đo năng suất | Phải sửa gợi ý sai | Hướng dẫn dùng, giải thích dữ liệu được ghi, lấy phản hồi hằng tuần | Trước và trong pilot |
-| Khách xin hoàn phí (bị tác động) | Thông tin đầy đủ · trung lập | Nhận tiền nhanh hơn / có thể nhận sai số tiền | Số tiền không rõ cách tính | Tin nhắn ghi cách tính và cách mở lại yêu cầu | Từ ngày đầu pilot |
-| Đối tác (`doi_tac`) | Theo dõi · trung lập | Chưa đổi quy trình / chưa được hưởng lợi | Điều khoản riêng bị áp dụng sai | Thông báo `doi_tac` chưa nằm trong pilot, xem lại sau | Sau `decision_date` |
+| Học viên lớp thử | Quản lý chặt · **Champion 1**, ủng hộ (đã gặp) | Đỡ thời gian tự dò / có thể tin nhầm kết quả "Đạt" | Mất điểm vì thiếu file, sai tên | Cho thử trên repo thật của chính mình, ghi lại chỗ hiểu nhầm | Tuần 14/12 |
+| Ban điều phối | Giữ hài lòng · **Champion 2**, ủng hộ (dự đoán) | Ít đơn xin nộp lại / chịu tiếng nếu công cụ báo sai | Khiếu nại về điểm | Gửi 1 trang phạm vi thử và điều kiện dừng | Trước lớp thử |
+| TA trưởng | Quản lý chặt · **thận trọng 1** (dự đoán) | Ít bài sai format / thêm việc duyệt | Phải nhận trách nhiệm khi AI báo Đạt sai | Mời cùng định nghĩa "đúng format" và duyệt đáp án | Tuần 14/12 |
+| Phụ trách dữ liệu / IT | Giữ hài lòng · **thận trọng 2** (dự đoán) | Có quy tắc dữ liệu rõ / thêm việc thẩm định | Lộ họ tên, MSSV, khóa API trong repo | Gửi sơ đồ luồng dữ liệu, xin ý kiến | Trước lớp thử |
+| Giảng viên ra đề | Giữ hài lòng · trung lập (dự đoán) | Ít câu hỏi cách nộp / phải xác nhận yêu cầu | README và LMS bị hiểu lệch | Nhờ xác nhận danh sách file từng lab | Trước mỗi lab |
+| Các TA khác | Thông tin đầy đủ · trung lập (dự đoán) | Chấm thuận hơn / bị hỏi về kết quả AI | Không giải thích được kết luận | Gửi tóm tắt sau lớp thử | Sau mỗi lab |
+| Học viên track khác | Theo dõi · chưa biết | Có thể dùng sau / chưa mất gì | Yêu cầu nộp khác track thử | Chưa mời, xem lại khi mở rộng | Sau lớp thử |
 
-Chưa xác định được Blocker (người có ảnh hưởng đang phản đối).
+Chưa gặp ai đang phản đối nên chưa ghi Blocker.
