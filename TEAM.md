@@ -3,7 +3,8 @@
 - Tên nhóm: Nhóm Chưa Có Tên
 - Trưởng nhóm và tài khoản GitHub: Nguyễn Hoàng Huy · `hhuydaugg`
 - Dự án: AI kiểm repo bài lab trước khi nộp; giai đoạn prototype đã test ([Day 17](https://github.com/hhuydaugg/K5-Track1-Day17-NhomChuaCoTen), [Day 19](https://github.com/hhuydaugg/K5-Track1-Day19-NhomChuaCoTen))
-- Link repo chung của nhóm: [điền link fork của trưởng nhóm]
+- Hình thức nộp: trao đổi theo nhóm, mỗi người nộp fork riêng
+- Link repo bài nộp của Vũ Gia Linh: https://github.com/vugialinh905-wq/K5-L3-Track1-DAY25-2A202603677-VuGiaLinh-Team-Stakeholder-Management
 
 ## Thành viên
 
