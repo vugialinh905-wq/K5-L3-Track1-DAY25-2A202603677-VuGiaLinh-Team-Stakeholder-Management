@@ -1,7 +1,5 @@
 # Nháp · Pitch cá nhân
 
-Trong 5 phút, mỗi thành viên viết pitch **3 câu** cho một stakeholder khác stakeholder chính của bài nhóm. Đây là phần thực hành; slide không liệt kê phiếu này trong format nộp.
-
 | Thành viên | Stakeholder khác | Pitch 3 câu |
 | --- | --- | --- |
-| [điền] | [điền] | [điền] |
+| Vũ Gia Linh | Kế toán trưởng | Đề nghị anh/chị duyệt quy tắc đối soát sổ cái và kiểm mẫu 100 đơn mỗi tuần trước khi pilot trợ lý hoàn phí chạy. Đối soát theo `trace_id` giúp phát hiện tin "đã hoàn" không có bút toán và đơn hoàn sai theo bảng giá cũ. Xin anh/chị cử một người cùng chốt quy tắc trước ngày 2026-12-18. |

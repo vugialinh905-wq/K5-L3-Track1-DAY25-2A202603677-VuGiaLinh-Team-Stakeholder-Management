@@ -1,31 +1,26 @@
 # Thông tin nhóm
 
-- Tên nhóm [điền]
-- Trưởng nhóm và tài khoản GitHub [điền]
-- Tên dự án, mô tả ngắn và giai đoạn hiện tại [điền]
-- Link repo chung của nhóm [điền]
+- Tên nhóm: VuGiaLinh (làm một mình)
+- Trưởng nhóm và tài khoản GitHub: Vũ Gia Linh · `vugialinh905-wq`
+- Tên dự án, mô tả ngắn và giai đoạn: Trợ lý hoàn phí LogiX-VN, soạn đề xuất hoàn phí cho nhân viên CSKH; đang chuẩn bị pilot. Dự án và số liệu kế thừa từ Lab 13 (nhóm D2HL), tình huống mô phỏng.
+- Link repo: https://github.com/vugialinh905-wq/K5-L3-Track1-DAY25-2A202603677-VuGiaLinh-Team-Stakeholder-Management
 
 ## Thành viên
 
 | STT | Họ và tên | MSSV | Vai trò | Phân công |
 | ---: | --- | --- | --- | --- |
-| 1 | [điền] | [điền] | Trưởng nhóm | [điền] |
-| 2 | [điền] | [điền] | [điền] | [điền] |
+| 1 | Vũ Gia Linh | 2A202603677 | Trưởng nhóm | Cả bốn bài |
 
 ## Sử dụng AI
 
-Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng, ghi "Không dùng".
-
 | Công cụ | Dùng vào việc gì | Nhóm đã kiểm tra thế nào |
 | --- | --- | --- |
-| [điền] | [điền] | [điền] |
+| Claude (Claude Code) | Đọc đề và hồ sơ Lab 13, soạn nháp cả bốn bài và pitch cá nhân | [Linh ghi cách đã kiểm tra sau khi rà] |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
-Mỗi thành viên thêm một mục theo mẫu sau.
+### VuGiaLinh-2A202603677
 
-### HoVaTenKhongDau-MSSV
-
-- Công việc đã làm và phần bài phụ trách [điền]
-- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit [điền]
-- Điều đã học hoặc cách áp dụng vào dự án [điền]
+- Công việc đã làm và phần bài phụ trách: chọn dự án, rà và chỉnh bản nháp bốn bài [bổ sung phần đã tự sửa]
+- Bằng chứng đóng góp: [link commit]
+- Điều đã học hoặc cách áp dụng vào dự án: [Linh tự viết]
